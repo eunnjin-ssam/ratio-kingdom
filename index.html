@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>비율의 왕국 — 수학 퀘스트</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<div class="stars" id="stars"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo">
+      <span class="logo-icon">🏰</span>
+      <span class="logo-text">비율의 왕국</span>
+    </div>
+    <div class="header-stats">
+      <div class="stat-pill">
+        <span class="stat-icon">⭐</span>
+        <span id="total-xp">0</span> XP
+      </div>
+      <div class="stat-pill">
+        <span class="stat-icon">🏅</span>
+        <span id="player-title">비의 초보자</span>
+      </div>
+      <button class="reset-btn" onclick="resetProgress()">초기화</button>
+    </div>
+  </div>
+</header>
+
+<main class="main-content">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="hero-eyebrow">6학년 수학 · 비와 비율</p>
+      <h1 class="hero-title">마법사가 되어<br>왕국을 구하라!</h1>
+      <p class="hero-desc">6개의 구역을 정복하며 비와 비율의 마법을 배워보세요.<br>각 구역은 독립적으로 진행되며 진행상황이 저장됩니다.</p>
+    </div>
+    <div class="hero-art">🧙‍♂️</div>
+  </section>
+
+  <section class="progress-overview">
+    <div class="progress-label">왕국 정복률</div>
+    <div class="progress-bar-outer">
+      <div class="progress-bar-inner" id="kingdom-progress" style="width:0%"></div>
+    </div>
+    <div class="progress-pct" id="kingdom-pct">0%</div>
+  </section>
+
+  <section class="stages-grid">
+    <div class="stages-title">모험 지도</div>
+    <div class="grid" id="stages-container"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>초등학교 6학년 수학 · 비와 비율 단원 | 자기주도 학습용</p>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/progress.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
